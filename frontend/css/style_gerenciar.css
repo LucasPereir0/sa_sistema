@@ -1,0 +1,130 @@
+/* Gerenciar Produto (Manage Product) Page Styles for Bike Shop */
+
+/* Hero Section */
+.hero-gerenciar {
+    padding: 2rem;
+    background-color: #ecf0f1;
+}
+
+.conteudo-gerenciar {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Table Styles */
+.table-wrapper {
+    margin-bottom: 2rem;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.tabela th, .tabela td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.tabela th {
+    background-color: #3498db;
+    color: #fff;
+    font-weight: bold;
+}
+
+.tabela tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Bottom Column */
+.bottom-column {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-between;
+}
+
+.gerenciar-box {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 300px;
+}
+
+.gerenciar-box h1 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+    font-size: 1.5rem;
+}
+
+.gerenciar-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.gerenciar-box input, .gerenciar-box select {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.gerenciar-box button {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 0.75rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.gerenciar-box button:hover {
+    background-color: #c0392b;
+}
+
+.delete-box button {
+    background-color: #e74c3c;
+}
+
+.delete-box button:hover {
+    background-color: #c0392b;
+}
+
+.estoque-box button {
+    background-color: #f39c12;
+}
+
+.estoque-box button:hover {
+    background-color: #e67e22;
+}
+
+.alerta-atualiza, .alerta-delete {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    margin-top: 0.5rem;
+}
+
+.espaco {
+    margin: 1rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .bottom-column {
+        flex-direction: column;
+    }
+
+    .gerenciar-box {
+        min-width: auto;
+    }
+}

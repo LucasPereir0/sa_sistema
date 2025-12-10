@@ -1,0 +1,81 @@
+/* Cadastro Usuario (User Registration) Page Styles for Bike Shop */
+
+/* Hero Section */
+.hero-cadastro {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.cadastro-box {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+.cadastro-box h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+}
+
+.cadastro-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.cadastro-box input {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.cadastro-box button {
+    background-color: #27ae60;
+    color: #fff;
+    border: none;
+    padding: 0.75rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.cadastro-box button:hover {
+    background-color: #229954;
+}
+
+.cadastro-box p {
+    text-align: center;
+    margin-top: 1rem;
+    color: #7f8c8d;
+}
+
+.cadastro-box a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.cadastro-box a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .hero-cadastro {
+        padding: 1rem;
+    }
+
+    .cadastro-box {
+        padding: 1.5rem;
+    }
+}
